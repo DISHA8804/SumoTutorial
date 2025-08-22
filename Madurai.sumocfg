@@ -1,0 +1,10 @@
+<configuration>
+  <input>
+    <net-file value="Madurai.net.xml"/>
+    <route-files value="Madurai.rou.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="2000"/>
+  </time>
+</configuration>
